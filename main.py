@@ -1,3 +1,5 @@
+### First commit to test the functionality of git.
+
 password = input("Enter your password: ")
 
 length = len(password)
